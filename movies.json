@@ -8,6 +8,26 @@
   ],
   "movies": [
     {
+      "title": "The Rivals of Amziah King",
+      "year": 2026,
+      "imdb": 7.3,
+      "poster": "/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "tmdb_id": 1124142,
+      "Mohammad": null,
+      "Mohannad": 6.6,
+      "Albandary": null,
+      "Jory": null,
+      "Moayad": null,
+      "imdb_id": "tt27706593",
+      "director": "Andrew Patterson",
+      "oscar_best_picture": false,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
       "title": "Ebenezer",
       "year": 2026,
       "imdb": null,
