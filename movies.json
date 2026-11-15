@@ -8,9 +8,26 @@
   ],
   "movies": [
     {
+      "title": "Ebenezer",
+      "year": 2026,
+      "imdb": null,
+      "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+      "tmdb_id": 1567605,
+      "Mohammad": null,
+      "Mohannad": 6.9,
+      "Albandary": null,
+      "Jory": null,
+      "Moayad": null,
+      "imdb_id": "tt38773219",
+      "director": "Ti West",
+      "genre": [
+        "Fantasy"
+      ]
+    },
+    {
       "title": "Primetime",
       "year": 2026,
-      "imdb": 7.0,
+      "imdb": 7,
       "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "tmdb_id": 1375441,
       "Mohammad": 7.4,
