@@ -8,6 +8,26 @@
   ],
   "movies": [
     {
+      "title": "Paper Tiger",
+      "year": 2026,
+      "imdb": 7,
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "tmdb_id": 1381273,
+      "Mohammad": null,
+      "Mohannad": 7.7,
+      "Albandary": null,
+      "Jory": null,
+      "Moayad": null,
+      "imdb_id": "tt34385689",
+      "director": "James Gray",
+      "oscar_best_picture": false,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
       "title": "The Rivals of Amziah King",
       "year": 2026,
       "imdb": 7.3,
